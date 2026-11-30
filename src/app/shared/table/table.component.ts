@@ -7,6 +7,7 @@ import { es } from 'date-fns/locale';
 import { Subscription } from 'rxjs';
 
 @Component({
+  standalone: false,
   selector: 'app-table',
   templateUrl: './table.component.html',
 })
