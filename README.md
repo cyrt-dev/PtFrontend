@@ -14,6 +14,8 @@ La [guía del flujo de BDO](docs/flujo-bdo.md) describe el registro de una orden
 
 El [registro de decisiones técnicas](docs/decisiones-tecnicas.md) explica las elecciones del equipo y cómo evolucionó el prototipo.
 
+La [guía de la interfaz Angular](docs/frontend.md) ubica las pantallas, las rutas y los servicios, y sigue el registro de una BDO desde el formulario hasta la API.
+
 ## Operación de la aplicación
 
 La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
