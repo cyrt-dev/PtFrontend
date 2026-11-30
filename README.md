@@ -6,6 +6,8 @@ En la empresa que participó en el proyecto, el personal registraba y daba segui
 
 Este repositorio contiene la interfaz en Angular. La aplicación consulta y actualiza la información a través de la API de [PtBackend](https://github.com/cyrt-dev/PtBackend).
 
+El [informe técnico de la entrega académica de 2024](https://github.com/cyrt-dev/PtBackend/blob/main/docs/informe-tecnico.md) describe el proceso original, el alcance de Crew and Bag y la evidencia de las pruebas.
+
 ## Operación de la aplicación
 
 La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
