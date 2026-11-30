@@ -1,36 +1,30 @@
-# Crew and Bag Frontend
+# Crew and Bag · Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.5.
+Cuando una aerolínea recupera equipaje extraviado, emite una Orden de Entrega de Equipaje (BDO, por *Baggage Delivery Order*). La empresa encargada de la entrega utiliza esa orden para organizar la recolección en el aeropuerto y el traslado al destino del pasajero.
 
-## Instalar dependesncias
-Para que el proyecto funcione se necesita instalar las dependencias estas deben ser ejecutadas en terminal con:
+En la empresa que participó en el proyecto, el personal registraba y daba seguimiento a las órdenes con formularios impresos y hojas de Excel. A medida que aumentaba el número de reportes, encontrar una orden, conocer su estado o reunir información sobre varias entregas requería revisar distintos registros. Crew and Bag se desarrolló como Proyecto Terminal de Ingeniería en Datos e Inteligencia Organizacional para reunir esas tareas en una aplicación web.
 
-`` npm install ``
-o
-` bun install `
-o
-` yarn install `
+Este repositorio contiene la interfaz en Angular. La aplicación consulta y actualiza la información a través de la API de [PtBackend](https://github.com/cyrt-dev/PtBackend).
 
-## Correr el Proyecto
+## Operación de la aplicación
 
-Ejcutar `ng serve` en la terminal. Se alojara en `http://localhost:4200/`.
+La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
 
-## Code scaffolding
+Los administradores y supervisores tienen acceso a la pantalla de usuarios. El panel de indicadores está disponible para administradores y permite consultar el volumen de reportes, su distribución por estado y los tiempos promedio de finalización.
 
-Ejecutar `ng generate component component-name` para generar un nuevo componente. tambien se puede utilizar `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Desarrollo local
 
-<!-- ## Build
+El arranque local está pendiente de resolver una incompatibilidad de dependencias. El proyecto declara Angular 18 y `@angular/ssr` 19. En una instalación limpia, `npm ci` devuelve `ERESOLVE`. Con `npm ci --legacy-peer-deps` se instalaron las dependencias, pero la compilación de desarrollo falló al resolver `TextFieldModule`.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Una vez resuelta la instalación, se requiere Node.js, npm y acceso a una instancia de la API. Para ejecutar ambos componentes en el mismo equipo, sigue primero la [guía de PtBackend](https://github.com/cyrt-dev/PtBackend#desarrollo-local).
 
-## Running unit tests
+1. Configura `apiUrl` en `src/environments/environment.ts`. Si la API se ejecuta en tu equipo con el puerto predeterminado, usa `http://localhost:8000`.
+2. Desde la raíz del repositorio, ejecuta `npm start` para iniciar el servidor de desarrollo.
+3. Abre `http://localhost:4200` e inicia sesión con una cuenta registrada en la API configurada.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+La compilación de producción utiliza la dirección de la API definida en `src/environments/environment.prod.ts`.
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page. -->
+| Comando | Descripción |
+| --- | --- |
+| `npm run build` | Compila la aplicación en `dist/pt-frontend/`. |
+| `npm test` | Inicia las pruebas unitarias con Karma. |
