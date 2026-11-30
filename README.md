@@ -1,10 +1,12 @@
-# Crew and Bag · Frontend
+# Sistema de gestión de entregas de equipaje · Frontend
 
 Cuando una aerolínea recupera equipaje extraviado, emite una Orden de Entrega de Equipaje (BDO, por *Baggage Delivery Order*). La empresa encargada de la entrega utiliza esa orden para organizar la recolección en el aeropuerto y el traslado al destino del pasajero.
 
-En la empresa que participó en el proyecto, el personal registraba y daba seguimiento a las órdenes con formularios impresos y hojas de Excel. A medida que aumentaba el número de reportes, encontrar una orden, conocer su estado o reunir información sobre varias entregas requería revisar distintos registros. Crew and Bag se desarrolló como Proyecto Terminal de Ingeniería en Datos e Inteligencia Organizacional para reunir esas tareas en una aplicación web.
+En **Crew and Bag**, la empresa para la que se desarrolló el sistema, el personal registraba y daba seguimiento a las órdenes con formularios impresos y hojas de Excel. A medida que aumentaba el número de reportes, encontrar una orden, conocer su estado o reunir información sobre varias entregas requería revisar distintos registros. La aplicación se desarrolló como Proyecto Terminal de Ingeniería en Datos e Inteligencia Organizacional para reunir esas tareas en una aplicación web.
 
 Este repositorio contiene la interfaz en Angular. La aplicación consulta y actualiza la información a través de la API de [PtBackend](https://github.com/cyrt-dev/PtBackend).
+
+El [informe técnico de la entrega académica de 2024](docs/informe-tecnico.md) describe el proceso original, el alcance de la aplicación y la evidencia de las pruebas.
 
 ## Operación de la aplicación
 
