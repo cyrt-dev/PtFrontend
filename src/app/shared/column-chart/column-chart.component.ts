@@ -14,6 +14,7 @@ import {
 import { DeliveryZone } from '../../models/delivery-zone.model';
 
 @Component({
+  standalone: false,
   selector: 'app-column-chart',
   templateUrl: './column-chart.component.html',
 })
