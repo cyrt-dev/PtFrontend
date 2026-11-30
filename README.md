@@ -12,6 +12,8 @@ La [guía de arquitectura](docs/arquitectura.md) explica cómo se conectan Angul
 
 La [guía del flujo de BDO](docs/flujo-bdo.md) describe el registro de una orden, sus cambios de estado y las acciones disponibles por rol.
 
+El [registro de decisiones técnicas](docs/decisiones-tecnicas.md) explica las elecciones del equipo y cómo evolucionó el prototipo.
+
 ## Operación de la aplicación
 
 La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
