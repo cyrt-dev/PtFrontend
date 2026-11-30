@@ -6,7 +6,7 @@ En **Crew and Bag**, la empresa para la que se desarrolló el sistema, el person
 
 Este repositorio contiene la interfaz en Angular. La aplicación consulta y actualiza la información a través de la API de [PtBackend](https://github.com/cyrt-dev/PtBackend).
 
-El [informe técnico de la entrega académica de 2024](https://github.com/cyrt-dev/PtBackend/blob/main/docs/informe-tecnico.md) describe el proceso original, el alcance de la aplicación y la evidencia de las pruebas.
+El [informe técnico de la entrega académica de 2024](https://github.com/cyrt-dev/PtBackend/blob/585e089c591a3ebab1c5900fb3a1eb97ed293e39/docs/informe-tecnico.md) describe el proceso original, el alcance de la aplicación y la evidencia de las pruebas.
 
 ## Operación de la aplicación
 
