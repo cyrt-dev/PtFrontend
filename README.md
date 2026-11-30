@@ -16,6 +16,10 @@ El [registro de decisiones técnicas](docs/decisiones-tecnicas.md) explica las e
 
 La [guía de la interfaz Angular](docs/frontend.md) ubica las pantallas, las rutas y los servicios, y sigue el registro de una BDO desde el formulario hasta la API.
 
+## Entrega académica de 2024
+
+Las ramas `academica/v0` conservan el código de la entrega del Proyecto Terminal de noviembre de 2024. Para consultar ambos componentes de esa versión, abre las ramas históricas de [PtFrontend](https://github.com/cyrt-dev/PtFrontend/tree/academica/v0) y [PtBackend](https://github.com/cyrt-dev/PtBackend/tree/academica/v0).
+
 ## Operación de la aplicación
 
 La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
