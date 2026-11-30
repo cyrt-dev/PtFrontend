@@ -14,14 +14,14 @@ Los administradores y supervisores tienen acceso a la pantalla de usuarios. El p
 
 ## Desarrollo local
 
-Para el entorno local, usa Node.js 22 y npm. Para iniciar sesión necesitas una instancia de la API y una cuenta registrada. Si vas a ejecutar ambos componentes en tu equipo, sigue primero la [guía de PtBackend](https://github.com/cyrt-dev/PtBackend#desarrollo-local).
+Para el entorno local, usa Node.js 22 y la versión de pnpm fijada en `package.json`. Si usas Corepack, habilita pnpm con `corepack enable pnpm`. Para iniciar sesión necesitas una instancia de la API y una cuenta registrada. Si vas a ejecutar ambos componentes en tu equipo, sigue primero la [guía de PtBackend](https://github.com/cyrt-dev/PtBackend#desarrollo-local).
 
 1. Configura `apiUrl` en `src/environments/environment.ts`. Si la API se ejecuta en tu equipo con el puerto predeterminado, usa `http://localhost:8000`.
 2. Desde la raíz del repositorio, instala las dependencias e inicia el servidor de desarrollo.
 
    ```bash
-   npm ci
-   npm start
+   pnpm install --frozen-lockfile
+   pnpm start
    ```
 
 3. Abre `http://localhost:4200`.
@@ -30,5 +30,9 @@ La compilación de producción utiliza la dirección de la API definida en `src/
 
 | Comando | Descripción |
 | --- | --- |
-| `npm run build` | Compila la aplicación en `dist/pt-frontend/`. |
-| `npm test` | Inicia las pruebas unitarias con Karma. |
+| `pnpm build` | Compila la aplicación en `dist/pt-frontend/`. |
+| `pnpm test` | Inicia las pruebas unitarias con Karma. |
+
+## Scripts de instalación de dependencias
+
+`pnpm-workspace.yaml` registra qué dependencias pueden ejecutar scripts durante la instalación. La instalación y la compilación verificadas usan los binarios que ya distribuyen las dependencias, así que no requieren ejecutar los scripts de `esbuild`, `@parcel/watcher`, `fsevents`, `lmdb` ni `msgpackr-extract`. Un script nuevo requiere una decisión explícita en esa configuración.

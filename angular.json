@@ -124,6 +124,7 @@
     }
   },
   "cli": {
+    "packageManager": "pnpm",
     "analytics": "764c1217-05b9-4f16-9218-6dff78ad5ecb"
   }
 }
