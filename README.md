@@ -8,6 +8,8 @@ Este repositorio contiene la interfaz en Angular. La aplicación consulta y actu
 
 El [informe técnico de la entrega académica de 2024](docs/informe-tecnico.md) describe el proceso original, el alcance de la aplicación y la evidencia de las pruebas.
 
+La [guía de arquitectura](docs/arquitectura.md) explica cómo se conectan Angular, FastAPI y MongoDB y describe el recorrido de una consulta de BDO.
+
 ## Operación de la aplicación
 
 La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
