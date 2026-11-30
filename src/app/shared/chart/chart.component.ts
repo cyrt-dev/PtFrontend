@@ -14,6 +14,7 @@ import { BdoStatus } from '../../models/bdo_status.model';
 import { AirlinesList } from '../../models/airlines.model';
 
 @Component({
+  standalone: false,
   selector: 'app-chart',
   templateUrl: 'chart.component.html',
   styleUrls: ['chart.components.scss'],

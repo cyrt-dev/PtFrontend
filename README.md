@@ -14,13 +14,17 @@ Los administradores y supervisores tienen acceso a la pantalla de usuarios. El p
 
 ## Desarrollo local
 
-El arranque local está pendiente de resolver una incompatibilidad de dependencias. El proyecto declara Angular 18 y `@angular/ssr` 19. En una instalación limpia, `npm ci` devuelve `ERESOLVE`. Con `npm ci --legacy-peer-deps` se instalaron las dependencias, pero la compilación de desarrollo falló al resolver `TextFieldModule`.
-
-Una vez resuelta la instalación, se requiere Node.js, npm y acceso a una instancia de la API. Para ejecutar ambos componentes en el mismo equipo, sigue primero la [guía de PtBackend](https://github.com/cyrt-dev/PtBackend#desarrollo-local).
+Para el entorno local, usa Node.js 22 y npm. Para iniciar sesión necesitas una instancia de la API y una cuenta registrada. Si vas a ejecutar ambos componentes en tu equipo, sigue primero la [guía de PtBackend](https://github.com/cyrt-dev/PtBackend#desarrollo-local).
 
 1. Configura `apiUrl` en `src/environments/environment.ts`. Si la API se ejecuta en tu equipo con el puerto predeterminado, usa `http://localhost:8000`.
-2. Desde la raíz del repositorio, ejecuta `npm start` para iniciar el servidor de desarrollo.
-3. Abre `http://localhost:4200` e inicia sesión con una cuenta registrada en la API configurada.
+2. Desde la raíz del repositorio, instala las dependencias e inicia el servidor de desarrollo.
+
+   ```bash
+   npm ci
+   npm start
+   ```
+
+3. Abre `http://localhost:4200`.
 
 La compilación de producción utiliza la dirección de la API definida en `src/environments/environment.prod.ts`.
 

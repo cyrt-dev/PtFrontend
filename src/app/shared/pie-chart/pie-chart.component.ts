@@ -2,6 +2,7 @@ import { isPlatformBrowser } from '@angular/common';
 import { Component, Inject, Input, OnInit, OnDestroy, PLATFORM_ID, SimpleChanges, OnChanges } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-pie-chart',
   templateUrl: './pie-chart.component.html',
 })
