@@ -10,6 +10,8 @@ El [informe técnico de la entrega académica de 2024](docs/informe-tecnico.md) 
 
 La [guía de arquitectura](docs/arquitectura.md) explica cómo se conectan Angular, FastAPI y MongoDB y describe el recorrido de una consulta de BDO.
 
+La [guía del flujo de BDO](docs/flujo-bdo.md) describe el registro de una orden, sus cambios de estado y las acciones disponibles por rol.
+
 ## Operación de la aplicación
 
 La pantalla de reportes reúne las órdenes de entrega. Al registrar una BDO, el personal captura datos como la aerolínea, el número de orden, la referencia y el destino. A partir de ese registro puede consultar el estado de la orden y actualizarlo conforme avanza la entrega, según los permisos de su cuenta.
